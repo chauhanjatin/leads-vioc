@@ -9,6 +9,7 @@ export const metadata = {
   other: {
     "business-profile-verification":
       "SDvKKHJ1K_TnHphverUj_AfRaVdILbvs75QjrM2Nz-I",
+    "p:domain_verify": "8381fe5937003904061b37d85e6cb7be",
   },
 };
 
